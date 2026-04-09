@@ -1,0 +1,18 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Idea files
+.vscode/
+.idea/
+
+# Local env files
+.env
+.env.local
+
+# Tool specific
+.gemini/
+.antigravity/
+implementation_plan.md
+task.md
+walkthrough.md
